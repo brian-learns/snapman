@@ -2,6 +2,8 @@
 
 A simple script to generate `MANPATH` from snap package man pages.
 
+**This is an AI-collaborative project** - developed with assistance from opencode AI tooling, combining human requirements with AI implementation.
+
 ## Problem
 
 Snap packages often include man pages in their installations (under `/snap/<package>/<version>/usr/share/man` or similar), but these are not automatically added to your `MANPATH`. This means `man` can't find them.
